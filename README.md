@@ -20,7 +20,6 @@ con Riverpod. El objetivo es cumplir los requisitos del reto técnico:
 - **Drift (Moor)** – persistencia local + migraciones
 - **SQLite** – base de datos subyacente
 - **Material 3** – UI moderna
-
 ---
 
 ## Funcionalidades
@@ -37,28 +36,6 @@ con Riverpod. El objetivo es cumplir los requisitos del reto técnico:
 - Scroll adaptado.
 - Listas fluidas en desktop y mobile.
 - Layouts que se adaptan a pantallas grandes.
-
----
-## Estructura del Proyecto
-
-├─ app/
-│ ├─ app.dart
-│ ├─ app_router.dart
-│ └─ app_providers.dart
-├─ features/
-│ ├─ home/
-│ │ └─ presentation/
-│ │ └─ home_screen.dart
-│ └─ items/
-│ ├─ data/local/
-│ │ └─ drift_database.dart
-│ │ └─ drift_database.g.dart
-│ └─ presentation/
-│ ├─ items_list_screen.dart
-│ ├─ item_form_screen.dart
-│ └─ item_detail_screen.dart
-└─ main.dart
-
 
 ---
 ## Como ejecutar el Proyecto
